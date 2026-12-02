@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fogo Lento | Brazilian Grill in Austin, TX</title>
+  <meta name="description" content="Slow-fire Brazilian grill in Austin, Texas. Picanha, feijoada and pão de queijo cooked over real wood fire. Book a table online.">
+  <meta property="og:title" content="Fogo Lento | Brazilian Grill">
+  <meta property="og:description" content="Slow-fire Brazilian grill in Austin, Texas. Book a table online.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#14110f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a href="#top" class="logo" aria-label="Fogo Lento, home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c2 6 9 9 9 17a9 9 0 0 1-18 0c0-5 3-7 4-11 1 3 3 4 4 4-1-4 0-7 1-10z" fill="currentColor"/></svg>
+        Fogo Lento
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Open menu</span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">Our story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#reserve" class="btn btn-small">Book a table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="embers" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow">Brazilian grill &middot; Austin, TX</p>
+        <h1>Cooked slow.<br><em>Over real fire.</em></h1>
+        <p class="lead">Picanha, sausages and grilled pineapple, cooked over oak the way it's done in the south of Brazil. Come hungry.</p>
+        <div class="hero-actions">
+          <a href="#reserve" class="btn">Book a table</a>
+          <a href="#menu" class="btn btn-ghost">See the menu</a>
+        </div>
+        <dl class="hero-facts">
+          <div><dt>Open</dt><dd>Tue to Sun</dd></div>
+          <div><dt>Dinner</dt><dd>5 PM to 11 PM</dd></div>
+          <div><dt>Wood</dt><dd>Texas post oak</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about container" id="about">
+      <div class="about-text reveal">
+        <p class="eyebrow">Our story</p>
+        <h2>A little piece of <em>Rio Grande do Sul</em>, in Texas.</h2>
+        <p>In the south of Brazil, Sunday means churrasco: family around the fire, meat on long skewers, nobody in a hurry. Fogo Lento brings that same table to Austin.</p>
+        <p>We salt our picanha with coarse salt only, let the fire do the work, and serve it straight from the skewer. Everything else, from the black beans to the pão de queijo, is made in-house every day.</p>
+      </div>
+      <ul class="about-stats reveal">
+        <li><strong>14h</strong><span>slow-cooked feijoada</span></li>
+        <li><strong>3</strong><span>ingredients in our picanha: beef, salt, fire</span></li>
+        <li><strong>100%</strong><span>made from scratch</span></li>
+      </ul>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Menu</p>
+          <h2>From the fire</h2>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Menu categories">
+          <button role="tab" aria-selected="true" aria-controls="tab-grill" id="t-grill">Grill</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-starters" id="t-starters" tabindex="-1">Starters</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-sides" id="t-sides" tabindex="-1">Sides</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-desserts" id="t-desserts" tabindex="-1">Desserts</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="tab-grill" aria-labelledby="t-grill">
+          <ul class="menu-list">
+            <li><div><h3>Picanha</h3><p>Top sirloin cap, coarse salt, sliced off the skewer</p></div><span class="price">$34</span></li>
+            <li><div><h3>Fraldinha</h3><p>Flank steak with garlic and chimichurri</p></div><span class="price">$29</span></li>
+            <li><div><h3>Linguiça</h3><p>House-made pork sausage, grilled over oak</p></div><span class="price">$18</span></li>
+            <li><div><h3>Frango com bacon</h3><p>Chicken thighs wrapped in bacon</p></div><span class="price">$22</span></li>
+            <li><div><h3>Churrasco for two</h3><p>Picanha, fraldinha, linguiça, chicken and all the sides</p></div><span class="price">$78</span></li>
+          </ul>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="tab-starters" aria-labelledby="t-starters" hidden>
+          <ul class="menu-list">
+            <li><div><h3>Pão de queijo</h3><p>Warm cheese bread, six pieces</p></div><span class="price">$9</span></li>
+            <li><div><h3>Coxinha</h3><p>Crispy chicken croquettes with catupiry cheese</p></div><span class="price">$12</span></li>
+            <li><div><h3>Pastel de carne</h3><p>Fried pastry filled with seasoned beef</p></div><span class="price">$11</span></li>
+            <li><div><h3>Grilled provolone</h3><p>With oregano and a drizzle of honey</p></div><span class="price">$13</span></li>
+          </ul>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="tab-sides" aria-labelledby="t-sides" hidden>
+          <ul class="menu-list">
+            <li><div><h3>Feijoada</h3><p>Black bean stew with pork, slow-cooked for 14 hours</p></div><span class="price">$14</span></li>
+            <li><div><h3>Farofa</h3><p>Toasted cassava flour with bacon and onion</p></div><span class="price">$6</span></li>
+            <li><div><h3>Vinagrete</h3><p>Tomato, onion and pepper salsa</p></div><span class="price">$5</span></li>
+            <li><div><h3>Grilled pineapple</h3><p>With cinnamon and brown sugar</p></div><span class="price">$7</span></li>
+          </ul>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="tab-desserts" aria-labelledby="t-desserts" hidden>
+          <ul class="menu-list">
+            <li><div><h3>Brigadeiro</h3><p>Chocolate truffles, four pieces</p></div><span class="price">$8</span></li>
+            <li><div><h3>Pudim</h3><p>Brazilian flan with caramel</p></div><span class="price">$9</span></li>
+            <li><div><h3>Romeu e Julieta</h3><p>Guava paste with fresh cheese</p></div><span class="price">$8</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reserve -->
+    <section class="reserve container" id="reserve">
+      <div class="reserve-copy reveal">
+        <p class="eyebrow">Reservations</p>
+        <h2>Save your seat by the fire.</h2>
+        <p>Book online in under a minute. For groups larger than 10, give us a call and we'll set up a long table for you.</p>
+        <p class="phone">(512) 555-0142</p>
+      </div>
+
+      <form class="reserve-form reveal" id="reserve-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <p class="error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <p class="error" aria-live="polite"></p>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required>
+            <p class="error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="time">Time</label>
+            <select id="time" name="time" required>
+              <option value="">Choose</option>
+              <option>5:00 PM</option><option>6:00 PM</option><option>7:00 PM</option>
+              <option>8:00 PM</option><option>9:00 PM</option>
+            </select>
+            <p class="error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="guests">Guests</label>
+            <input id="guests" name="guests" type="number" min="1" max="10" value="2" required>
+            <p class="error" aria-live="polite"></p>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-full">Request reservation</button>
+        <p class="form-success" role="status" hidden></p>
+      </form>
+    </section>
+
+    <!-- Visit -->
+    <section class="visit" id="visit">
+      <div class="container visit-inner">
+        <div class="visit-info reveal">
+          <p class="eyebrow">Visit us</p>
+          <h2>Find the smoke.</h2>
+          <address>
+            East 6th Street<br>Austin, TX
+          </address>
+          <table class="hours">
+            <caption class="sr-only">Opening hours</caption>
+            <tr><th scope="row">Monday</th><td>Closed</td></tr>
+            <tr><th scope="row">Tue to Thu</th><td>5 PM to 10 PM</td></tr>
+            <tr><th scope="row">Fri and Sat</th><td>5 PM to 11 PM</td></tr>
+            <tr><th scope="row">Sunday</th><td>12 PM to 9 PM</td></tr>
+          </table>
+        </div>
+        <div class="map reveal">
+          <iframe title="Map showing East Austin, Texas" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=East+6th+Street,+Austin,+TX&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="logo">Fogo Lento</p>
+      <p class="disclaimer">Concept project designed and built by <a href="https://github.com/natansouza-dev">Natan Souza</a>. Fogo Lento is a fictional restaurant; the address and phone number are placeholders.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
